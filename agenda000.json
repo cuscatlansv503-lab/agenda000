@@ -1,157 +1,352 @@
 [
   {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/hd/hd5.php"
-  },
-  {
-    "time": "17:45",
-    "event": "Real Betis x Como",
+    "time": "12:00",
+    "event": "Hertha BSC x Darmstadt 98",
     "url": "https://v3.sportsonline.to/channels/hd/hd9.php"
   },
   {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
-  },
-  {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/hd/hd4.php"
-  },
-  {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/hd/hd3.php"
-  },
-  {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/pt/eleven1.php"
-  },
-  {
-    "time": "17:45",
-    "event": "Real Betis x Como",
-    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
-  },
-  {
-    "time": "19:30",
-    "event": "Volleyball: Rana Verona x Tours VB",
-    "url": "https://v3.sportsonline.to/channels/pt/sporttv4.php"
-  },
-  {
-    "time": "19:45",
-    "event": "Handball: Barcelona x SC Magdeburg",
-    "url": "https://v3.sportsonline.to/channels/pt/sporttv2.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Stuttgart x Lille",
-    "url": "https://v3.sportsonline.to/channels/hd/hd4.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Stuttgart x Lille",
-    "url": "https://v3.sportsonline.to/channels/hd/hd10.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Stuttgart x Lille",
-    "url": "https://v3.sportsonline.to/channels/bra/br4.php"
-  },
-  {
-    "time": "20:00",
-    "event": "PSV x Atlético Madrid",
-    "url": "https://v3.sportsonline.to/channels/hd/hd9.php"
-  },
-  {
-    "time": "20:00",
-    "event": "PSV x Atlético Madrid",
-    "url": "https://v3.sportsonline.to/channels/pt/eleven2.php"
-  },
-  {
-    "time": "20:00",
-    "event": "PSV x Atlético Madrid",
-    "url": "https://v3.sportsonline.to/channels/bra/br5.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Liverpool x Porto",
-    "url": "https://v3.sportsonline.to/channels/hd/hd2.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Liverpool x Porto",
-    "url": "https://v3.sportsonline.to/channels/pt/sporttv5.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Liverpool x Porto",
-    "url": "https://v3.sportsonline.to/channels/bra/br1.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Lens x Bodø / Glimt",
-    "url": "https://v3.sportsonline.to/channels/hd/hd11.php"
-  },
-  {
-    "time": "20:00",
-    "event": "LASK Linz x Fenerbahçe",
-    "url": "https://v3.sportsonline.to/channels/hd/hd5.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Borussia Dortmund x Internazionale",
-    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Borussia Dortmund x Internazionale",
-    "url": "https://v3.sportsonline.to/channels/hd/hd3.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Borussia Dortmund x Internazionale",
-    "url": "https://v3.sportsonline.to/channels/hd/hd7.php"
-  },
-  {
-    "time": "20:00",
-    "event": "Borussia Dortmund x Internazionale",
+    "time": "12:00",
+    "event": "Hertha BSC x Darmstadt 98",
     "url": "https://v3.sportsonline.to/channels/pt/eleven3.php"
   },
   {
-    "time": "20:00",
-    "event": "Borussia Dortmund x Internazionale",
+    "time": "12:30",
+    "event": "Stoke City x West Bromwich Albion",
+    "url": "https://v3.sportsonline.to/channels/hd/hd1.php"
+  },
+  {
+    "time": "12:30",
+    "event": "Stoke City x West Bromwich Albion",
+    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
+  },
+  {
+    "time": "13:00",
+    "event": "Levante x Deportivo Alavés",
+    "url": "https://v3.sportsonline.to/channels/hd/hd6.php"
+  },
+  {
+    "time": "13:00",
+    "event": "Levante x Deportivo Alavés",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven2.php"
+  },
+  {
+    "time": "13:00",
+    "event": "Pau x Saint-Étienne",
+    "url": "https://v3.sportsonline.to/channels/hd/hd4.php"
+  },
+  {
+    "time": "13:00",
+    "event": "Alanyaspor x Samsunspor",
+    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
+  },
+  {
+    "time": "13:00",
+    "event": "Rugby: Lions x Stade Toulousain",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv4.php"
+  },
+  {
+    "time": "14:00",
+    "event": "Cagliari x Venezia",
+    "url": "https://v3.sportsonline.to/channels/hd/hd7.php"
+  },
+  {
+    "time": "14:00",
+    "event": "Cagliari x Venezia",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv2.php"
+  },
+  {
+    "time": "14:30",
+    "event": "Borussia Dortmund x Augsburg",
+    "url": "https://v3.sportsonline.to/channels/hd/hd3.php"
+  },
+  {
+    "time": "14:30",
+    "event": "Borussia Dortmund x Augsburg",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven3.php"
+  },
+  {
+    "time": "14:30",
+    "event": "Stuttgart x Union Berlin",
+    "url": "https://v3.sportsonline.to/channels/hd/hd9.php"
+  },
+  {
+    "time": "14:30",
+    "event": "Köln x RB Leipzig",
+    "url": "https://v3.sportsonline.to/channels/hd/hd10.php"
+  },
+  {
+    "time": "15:00",
+    "event": "Liverpool x Leeds United",
+    "url": "https://v3.sportsonline.to/channels/hd/hd1.php"
+  },
+  {
+    "time": "15:00",
+    "event": "Liverpool x Leeds United",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven1.php"
+  },
+  {
+    "time": "15:00",
+    "event": "Liverpool x Leeds United",
+    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
+  },
+  {
+    "time": "15:00",
+    "event": "Fulham x Brentford",
+    "url": "https://v3.sportsonline.to/channels/hd/hd2.php"
+  },
+  {
+    "time": "15:00",
+    "event": "Fulham x Brentford",
     "url": "https://v3.sportsonline.to/channels/bra/br6.php"
   },
   {
-    "time": "20:00",
-    "event": "Arsenal x Real Madrid",
+    "time": "15:00",
+    "event": "Ipswich Town x Newcastle United",
+    "url": "https://v3.sportsonline.to/channels/hd/hd11.php"
+  },
+  {
+    "time": "15:15",
+    "event": "Villarreal x Rayo Vallecano",
+    "url": "https://v3.sportsonline.to/channels/hd/hd6.php"
+  },
+  {
+    "time": "15:15",
+    "event": "Villarreal x Rayo Vallecano",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven2.php"
+  },
+  {
+    "time": "15:30",
+    "event": "Estoril x Santa Clara",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv1.php"
+  },
+  {
+    "time": "16:00",
+    "event": "Eyüpspor x Galatasaray",
+    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
+  },
+  {
+    "time": "16:00",
+    "event": "Eyüpspor x Galatasaray",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv5.php"
+  },
+  {
+    "time": "16:15",
+    "event": "PSG x Paris",
+    "url": "https://v3.sportsonline.to/channels/hd/hd4.php"
+  },
+  {
+    "time": "16:15",
+    "event": "PSG x Paris",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv3.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Lecce x Sassuolo",
+    "url": "https://v3.sportsonline.to/channels/hd/hd7.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Lecce x Sassuolo",
+    "url": "https://v3.sportsonline.to/channels/bra/br6.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Palmeiras x Mamelodi Sundowns",
+    "url": "https://v3.sportsonline.to/channels/hd/hd9.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Palmeiras x Mamelodi Sundowns",
+    "url": "https://v3.sportsonline.to/channels/hd/hd5.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Palmeiras x Mamelodi Sundowns",
+    "url": "https://v3.sportsonline.to/channels/bra/br1.php"
+  },
+  {
+    "time": "17:00",
+    "event": "Palmeiras x Mamelodi Sundowns",
+    "url": "https://v3.sportsonline.to/channels/bra/br3.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Manchester City x Chelsea",
+    "url": "https://v3.sportsonline.to/channels/hd/hd1.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Manchester City x Chelsea",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven1.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Manchester City x Chelsea",
+    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Málaga x Barcelona",
+    "url": "https://v3.sportsonline.to/channels/hd/hd2.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Málaga x Barcelona",
+    "url": "https://v3.sportsonline.to/channels/hd/hd6.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Málaga x Barcelona",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven2.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Málaga x Barcelona",
+    "url": "https://v3.sportsonline.to/channels/bra/br4.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Borussia M'gladbach x Eintracht Frankfurt",
+    "url": "https://v3.sportsonline.to/channels/hd/hd3.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Borussia M'gladbach x Eintracht Frankfurt",
+    "url": "https://v3.sportsonline.to/channels/pt/eleven3.php"
+  },
+  {
+    "time": "17:30",
+    "event": "Al Nassr x Al Shabab",
+    "url": "https://v3.sportsonline.to/channels/hd/hd11.php"
+  },
+  {
+    "time": "17:45",
+    "event": "Heerenveen x Go Ahead Eagles",
+    "url": "https://v3.sportsonline.to/channels/hd/hd10.php"
+  },
+  {
+    "time": "18:00",
+    "event": "Marítimo x Rio Ave",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv2.php"
+  },
+  {
+    "time": "18:00",
+    "event": "Tennis: Next Gen ATP Finals 2026",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv5.php"
+  },
+  {
+    "time": "18:00",
+    "event": "Lusitania FC Lourosa x Tondela",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv4.php"
+  },
+  {
+    "time": "19:00",
+    "event": "CR Belouizdad x Red Arrows",
+    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
+  },
+  {
+    "time": "19:30",
+    "event": "Dynamo Dresden x Energie Cottbus",
+    "url": "https://v3.sportsonline.to/channels/hd/hd3.php"
+  },
+  {
+    "time": "19:45",
+    "event": "Como x Bologna",
+    "url": "https://v3.sportsonline.to/channels/hd/hd7.php"
+  },
+  {
+    "time": "19:45",
+    "event": "Como x Bologna",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv3.php"
+  },
+  {
+    "time": "19:45",
+    "event": "Como x Bologna",
+    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
+  },
+  {
+    "time": "19:45",
+    "event": "Nice x Lens",
+    "url": "https://v3.sportsonline.to/channels/hd/hd4.php"
+  },
+  {
+    "time": "19:45",
+    "event": "Darts: World Darts Championship",
     "url": "https://v3.sportsonline.to/channels/hd/hd1.php"
   },
   {
     "time": "20:00",
-    "event": "Arsenal x Real Madrid",
+    "event": "Real Betis x Racing Santander",
     "url": "https://v3.sportsonline.to/channels/hd/hd6.php"
   },
   {
     "time": "20:00",
-    "event": "Arsenal x Real Madrid",
+    "event": "Real Betis x Racing Santander",
     "url": "https://v3.sportsonline.to/channels/pt/eleven1.php"
   },
   {
     "time": "20:00",
-    "event": "Arsenal x Real Madrid",
-    "url": "https://v3.sportsonline.to/channels/bra/br2.php"
+    "event": "PEC Zwolle x Excelsior",
+    "url": "https://v3.sportsonline.to/channels/hd/hd10.php"
   },
   {
-    "time": "20:00",
-    "event": "Southampton x Burnley",
+    "time": "20:30",
+    "event": "Gil Vicente x Sporting CP",
     "url": "https://v3.sportsonline.to/channels/pt/sporttv1.php"
   },
   {
-    "time": "00:30",
-    "event": "Atlético Nacional x Once Caldas",
-    "url": "https://v3.sportsonline.to/channels/hd/hd10.php"
+    "time": "20:30",
+    "event": "Gil Vicente x Sporting CP",
+    "url": "https://v3.sportsonline.to/channels/bra/br6.php"
+  },
+  {
+    "time": "21:00",
+    "event": "Santa Fe x Atlético Bucaramanga",
+    "url": "https://v3.sportsonline.to/channels/hd/hd8.php"
+  },
+  {
+    "time": "21:00",
+    "event": "Surf: WSL - Lexus Pipe Masters",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv5.php"
+  },
+  {
+    "time": "22:00",
+    "event": "Rosario Central x River Plate",
+    "url": "https://v3.sportsonline.to/channels/hd/hd11.php"
+  },
+  {
+    "time": "22:00",
+    "event": "Rosario Central x River Plate",
+    "url": "https://v3.sportsonline.to/channels/bra/br6.php"
+  },
+  {
+    "time": "22:00",
+    "event": "NBA: Milwaukee Bucks @ Memphis Grizzlies",
+    "url": "https://v3.sportsonline.to/channels/hd/hd2.php"
+  },
+  {
+    "time": "00:00",
+    "event": "UFC 335: Prelims",
+    "url": "https://v3.sportsonline.to/channels/hd/hd5.php"
+  },
+  {
+    "time": "01:30",
+    "event": "NBA: New York Knicks @ Miami Heat",
+    "url": "https://v3.sportsonline.to/channels/hd/hd9.php"
+  },
+  {
+    "time": "01:30",
+    "event": "NBA: New York Knicks @ Miami Heat",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv2.php"
+  },
+  {
+    "time": "02:00",
+    "event": "UFC 335: Charles Oliveira vs Diego Lopes",
+    "url": "https://v3.sportsonline.to/channels/hd/hd5.php"
+  },
+  {
+    "time": "02:00",
+    "event": "UFC 335: Charles Oliveira vs Diego Lopes",
+    "url": "https://v3.sportsonline.to/channels/pt/sporttv1.php"
   }
 ]
